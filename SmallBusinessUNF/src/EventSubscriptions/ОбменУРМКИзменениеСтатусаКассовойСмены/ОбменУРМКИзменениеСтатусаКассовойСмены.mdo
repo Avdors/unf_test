@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e42b642-9bf1-4150-b4fe-236be38dcab3">
+  <name>ОбменУРМКИзменениеСтатусаКассовойСмены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен УРМКИзменение статуса кассовой смены</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.КассоваяСмена</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.ИнтеграцияУРМКУНФСобытия.ОбменУРМКЗакрытиеСменыОбработкаПроведения</handler>
+</mdclass:EventSubscription>

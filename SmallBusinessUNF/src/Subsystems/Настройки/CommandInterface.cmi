@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsOrder>
+    <orderFragments>
+      <group>ActionsPanelTools</group>
+      <commands>CommonCommand.СменитьПароль</commands>
+      <commands>CommonCommand.УдалениеОбъектов</commands>
+      <commands>CommonCommand.ДополнительныеОбработкиНастройки</commands>
+    </orderFragments>
+  </commandsOrder>
+  <subsystemsOrder>
+    <subsystems>Subsystem.Настройки.Subsystem.Настройки</subsystems>
+    <subsystems>Subsystem.Настройки.Subsystem.ПерсональныеНастройки</subsystems>
+    <subsystems>Subsystem.Настройки.Subsystem.Администрирование</subsystems>
+    <subsystems>Subsystem.Настройки.Subsystem.Маркировка</subsystems>
+    <subsystems>Subsystem.Настройки.Subsystem.Интеграции</subsystems>
+  </subsystemsOrder>
+</cmi:CommandInterface>

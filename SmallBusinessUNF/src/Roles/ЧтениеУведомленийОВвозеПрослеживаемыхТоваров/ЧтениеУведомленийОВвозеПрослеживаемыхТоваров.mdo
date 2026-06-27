@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="891ddd71-a7b7-4e17-90e8-5c54099c6b59">
+  <name>ЧтениеУведомленийОВвозеПрослеживаемыхТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение уведомлений о ввозе прослеживаемых товаров</value>
+  </synonym>
+</mdclass:Role>

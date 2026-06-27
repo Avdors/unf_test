@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20499018-da07-45e5-8b1f-51dd8b49657a">
+  <producedTypes>
+    <managerType typeId="39cf9e6d-a11e-4661-ae54-9b65830b90c4" valueTypeId="c269147a-1ba2-417d-b14c-4498e058ac99"/>
+    <valueManagerType typeId="5847903d-0a07-489d-84ed-13f229c9bf2f" valueTypeId="1a2428f6-86bf-4c08-904d-0f87cc947321"/>
+    <valueKeyType typeId="4f42d674-8de8-4a9f-92f1-979c5597b988" valueTypeId="29f14e9f-94c6-4041-adc5-db09b0188465"/>
+  </producedTypes>
+  <name>МиграцияСерийНоменклатурыВыполнена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция серий номенклатуры выполнена</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

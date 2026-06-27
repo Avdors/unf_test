@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9de010e-1f68-4e03-b0f3-bcdc55fd6f6a">
+  <name>ДобавлениеИзменениеЗаказовНаПроизводствоПродажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение заказов на производство (продажи)</value>
+  </synonym>
+</mdclass:Role>
